@@ -1,4 +1,4 @@
-<p align="center"><img width="240" height="240" alt="icon" src="icon.jpg" /></p>
+<p align="center"><img alt="Megabonk for Nintendo Switch — animated banner" src="docs/megabonk-banner.gif" /></p>
 
 <p align="center">
   <a href="https://ko-fi.com/banhmi93p"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
